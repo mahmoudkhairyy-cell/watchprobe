@@ -17,3 +17,10 @@ Put a characteristic UUID (from the dump) in the first box, hex bytes in the sec
 Only send to characteristics that have WRITE or WRITE_NR. Start with harmless ones, one at a time.
 
 The log is also saved in the app's external files folder (the first log line shows the exact path).
+
+## Prebuilt APK (no laptop needed)
+GitHub Actions builds a debug APK on every push to `main` and publishes it here:
+
+https://github.com/mahmoudkhairyy-cell/watchprobe/releases/download/latest/WatchProbe.apk
+
+The project source also lives in `watchprobe-source.b64` (a base64 tar.gz of this folder, minus the README) so the workflow can unpack and build it without a local checkout.
